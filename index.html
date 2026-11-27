@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071426">
+<meta name="description" content="Santosh Power Solutions — electrical, fan and cooler services in Sanjay Gandhi Nagar, Nagpur. Call or WhatsApp for enquiries.">
+<title>Santosh Power Solutions | Electrical & Appliance Services</title>
+<style>
+:root{--navy:#071426;--navy2:#0d2038;--yellow:#ffd21a;--white:#f8fafc;--muted:#b8c5d6;--green:#16a34a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f7fb;color:#101827}
+a{text-decoration:none;color:inherit}.top{background:#030b16;color:#e9eef7;padding:10px 5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;box-shadow:0 5px 18px #0003}
+.nav{max-width:1200px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;line-height:1}.logo{width:48px;height:48px;border:2px solid var(--yellow);border-radius:50%;display:grid;place-items:center;color:var(--yellow);font-size:30px}
+.brand strong{display:block;font-size:23px;letter-spacing:.5px}.brand small{display:block;color:var(--yellow);font-size:12px;letter-spacing:1px;margin-top:4px}
+nav{display:flex;gap:22px;align-items:center;font-size:14px;font-weight:700}nav a:hover{color:var(--yellow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 19px;border-radius:10px;font-weight:800;border:0;cursor:pointer}
+.btn-yellow{background:var(--yellow);color:#111}.btn-green{background:var(--green);color:white}.btn-outline{border:1px solid #ffffff66;color:white}
+.lang{background:#172b45;border:1px solid #52647a;color:white;padding:9px 12px;border-radius:8px;cursor:pointer}
+.hero{background:radial-gradient(circle at 75% 25%,#24496d 0,#102944 35%,#071426 75%);color:white;overflow:hidden}
+.hero-inner{max-width:1200px;margin:auto;min-height:490px;padding:70px 22px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px}
+.eyebrow{color:var(--yellow);font-weight:900;letter-spacing:3px;font-size:13px}.hero h1{font-size:clamp(36px,5vw,60px);line-height:1.05;margin:16px 0}.hero h1 span{color:var(--yellow)}.hero p{color:#d7e1ee;font-size:18px;line-height:1.65;max-width:580px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.hero-art{min-height:330px;border:1px solid #ffffff30;border-radius:24px;background:linear-gradient(140deg,#173653,#071426);display:grid;place-items:center;position:relative;overflow:hidden}
+.hero-art:before{content:"";position:absolute;width:280px;height:280px;border:2px solid #ffd21a55;border-radius:50%;box-shadow:0 0 0 35px #ffd21a0c,0 0 0 75px #ffd21a08}
+.electrician{position:relative;text-align:center;z-index:1;padding:25px}.electrician .symbol{font-size:100px;filter:drop-shadow(0 8px 20px #0008)}.electrician h3{font-size:25px;margin:5px}.electrician p{font-size:13px;margin:5px;color:#cbd5e1}
+.trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;color:#e8eef7;font-size:13px}.trust span{background:#ffffff12;border:1px solid #ffffff24;padding:8px 11px;border-radius:20px}
+section{padding:70px 22px}.wrap{max-width:1200px;margin:auto}.section-head{text-align:center;margin-bottom:35px}.section-head small{color:#b28a00;font-weight:900;letter-spacing:2px}.section-head h2{font-size:clamp(27px,4vw,40px);margin:9px 0;color:var(--navy)}.section-head p{color:#64748b;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e2e8f0;border-radius:16px;padding:23px;box-shadow:0 8px 25px #0b1b2c0b;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #0b1b2c18}.icon{width:48px;height:48px;border-radius:13px;background:#fff3bf;color:#765900;display:grid;place-items:center;font-size:25px}.card h3{margin:15px 0 8px;color:#10233a}.card p{color:#64748b;line-height:1.55;margin:0;font-size:14px}
+.dark{background:var(--navy);color:white}.dark .section-head h2{color:white}.dark .section-head p{color:#bdc9d8}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.feature-panel{background:linear-gradient(145deg,#173553,#0a1729);padding:30px;border-radius:20px;border:1px solid #ffffff20}.feature-panel h3{font-size:26px;margin-top:0}.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.feature-list div{padding:13px;background:#ffffff0d;border-radius:10px;color:#e6edf6}.feature-list b{color:var(--yellow);margin-right:6px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.gallery-item{min-height:180px;border-radius:15px;background:linear-gradient(135deg,#23496a,#0c1c30);color:white;display:flex;align-items:end;padding:18px;font-weight:800;position:relative;overflow:hidden}.gallery-item:before{content:"⚡";position:absolute;right:18px;top:12px;font-size:62px;color:#ffd21a55}.gallery-item span{position:relative}
+.note{font-size:13px;color:#64748b;text-align:center;margin-top:16px}
+.contact{background:linear-gradient(120deg,#071426,#163654);color:white}.contact .section-head h2{color:white}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.contact-box{background:#ffffff10;border:1px solid #ffffff25;padding:25px;border-radius:16px}.contact-box p{color:#d6e0eb;line-height:1.7}.contact-box strong{color:var(--yellow)}
+form{display:grid;gap:12px}input,textarea{width:100%;padding:14px;border-radius:9px;border:1px solid #ffffff35;background:#071426;color:white;font:inherit}textarea{min-height:100px;resize:vertical}input::placeholder,textarea::placeholder{color:#a8b6c7}
+footer{background:#030b16;color:#b8c5d6;text-align:center;padding:25px;font-size:13px}.float{position:fixed;right:18px;bottom:18px;background:#16a34a;color:white;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:27px;box-shadow:0 8px 25px #0004;z-index:20}
+@media(max-width:850px){nav{display:none}.hero-inner,.split,.contact-grid{grid-template-columns:1fr}.hero-inner{padding-top:48px}.grid{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.top{font-size:11px}.nav{padding:12px 16px}.brand strong{font-size:18px}.logo{width:42px;height:42px}.hero-inner{padding:45px 18px}.hero-art{min-height:250px}.grid,.gallery{grid-template-columns:1fr}.feature-list{grid-template-columns:1fr}section{padding:55px 18px}.btn{width:100%}}
+</style>
+</head>
+<body>
+<div class="top">
+  <span>📍 Sanjay Gandhi Nagar, Nagpur, Maharashtra · Near Rishi Hardware</span>
+  <span>🕒 Enquiry & service hours: please call to confirm</span>
+</div>
+<header><div class="nav">
+  <a class="brand" href="#home"><span class="logo">ϟ</span><span><strong>SANTOSH</strong><small>POWER SOLUTIONS</small></span></a>
+  <nav><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+  <button class="lang" id="langBtn" type="button">हिंदी</button>
+  <a class="btn btn-yellow" href="tel:+918180071540">☎ +91 81800 71540</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+ <div>
+  <div class="eyebrow" data-en="YOUR LOCAL ELECTRICAL SERVICE" data-hi="आपकी स्थानीय इलेक्ट्रिकल सर्विस">YOUR LOCAL ELECTRICAL SERVICE</div>
+  <h1 data-en="Complete Electrical &amp; <span>Appliance Services</span>" data-hi="संपूर्ण इलेक्ट्रिकल और <span>अप्लायंस सर्विस</span>">Complete Electrical &amp; <span>Appliance Services</span></h1>
+  <p data-en="Electrical installation, repair and maintenance for homes, shops and workplaces in Nagpur. Fan and cooler services are also available." data-hi="नागपुर में घर, दुकान और कार्यस्थलों के लिए इलेक्ट्रिकल इंस्टॉलेशन, रिपेयरिंग और मेंटेनेंस। पंखे और कूलर की सर्विस भी उपलब्ध।">Electrical installation, repair and maintenance for homes, shops and workplaces in Nagpur. Fan and cooler services are also available.</p>
+  <div class="actions"><a class="btn btn-yellow" href="tel:+918180071540">☎ <span data-en="Call Now" data-hi="अभी कॉल करें">Call Now</span></a><a class="btn btn-green" target="_blank" rel="noopener" href="https://wa.me/918180071540?text=Hello%20Santosh%2C%20I%20need%20electrical%20service.">☏ WhatsApp</a></div>
+  <div class="trust"><span>✓ Residential</span><span>✓ Commercial</span><span>✓ Industrial</span><span>✓ Fan & Cooler</span></div>
+ </div>
+ <div class="hero-art"><div class="electrician"><div class="symbol">⚡</div><h3>SANTOSH POWER SOLUTIONS</h3><p>Electrical · Fan · Cooler · Maintenance</p></div></div>
+</div></section>
+
+<section id="services"><div class="wrap"><div class="section-head"><small>OUR SERVICES</small><h2 data-en="Electrical & Appliance Services" data-hi="इलेक्ट्रिकल और अप्लायंस सेवाएँ">Electrical & Appliance Services</h2><p data-en="A wide range of services for homes, businesses and industrial spaces." data-hi="घर, व्यवसाय और औद्योगिक परिसर के लिए विभिन्न सेवाएँ।">A wide range of services for homes, businesses and industrial spaces.</p></div>
+<div class="grid">
+ <article class="card"><div class="icon">🏠</div><h3>Complete Electrical Services</h3><p>General electrical installation, troubleshooting and service enquiries.</p></article>
+ <article class="card"><div class="icon">🏡</div><h3>Residential Electrical Work</h3><p>Electrical work for houses, flats and residential buildings.</p></article>
+ <article class="card"><div class="icon">🏬</div><h3>Commercial Electrical Work</h3><p>Electrical work for shops, offices and commercial premises.</p></article>
+ <article class="card"><div class="icon">🏭</div><h3>Industrial Electrical Work</h3><p>Electrical work enquiries for industrial spaces and facilities.</p></article>
+ <article class="card"><div class="icon">🔌</div><h3>House Wiring & Installation</h3><p>New wiring, fittings and electrical installations.</p></article>
+ <article class="card"><div class="icon">⚙️</div><h3>MCB, DB & Panel Work</h3><p>MCB, distribution board and electrical panel work.</p></article>
+ <article class="card"><div class="icon">🛠️</div><h3>Electrical Repair & Maintenance</h3><p>Electrical fault checking, repairs and maintenance enquiries.</p></article>
+ <article class="card"><div class="icon">🔋</div><h3>Inverter & Lighting Solutions</h3><p>Inverter-related work and indoor/outdoor lighting solutions.</p></article>
+ <article class="card"><div class="icon">🌀</div><h3>Fan Installation & Repair</h3><p>Fan installation, repair and maintenance enquiries.</p></article>
+ <article class="card"><div class="icon">❄️</div><h3>Cooler Installation & Repair</h3><p>Cooler installation, repair and maintenance enquiries.</p></article>
+ <article class="card"><div class="icon">💡</div><h3>Lighting & Fittings</h3><p>Light, switch, socket and fitting installation enquiries.</p></article>
+ <article class="card"><div class="icon">📞</div><h3>Service Enquiry</h3><p>Contact Santosh to discuss the work, availability and estimate.</p></article>
+</div></div></section>
+
+<section class="dark" id="about"><div class="wrap split">
+ <div><div class="eyebrow">ABOUT US · हमारे बारे में</div><h2 style="font-size:36px">SANTOSH POWER SOLUTIONS</h2><p style="color:#cbd5e1;line-height:1.8">Your local contact for electrical, fan and cooler service enquiries in Sanjay Gandhi Nagar, Nagpur. Contact us to discuss your requirements and confirm service availability.</p><p style="color:#cbd5e1;line-height:1.8">संजय गांधी नगर, नागपुर में इलेक्ट्रिकल, पंखे और कूलर से जुड़े कामों के लिए संपर्क करें। काम और उपलब्धता की जानकारी फोन पर प्राप्त करें।</p><a class="btn btn-yellow" href="#contact">Contact Santosh</a></div>
+ <div class="feature-panel"><h3>Why Contact Us? · हमसे संपर्क क्यों करें?</h3><div class="feature-list"><div><b>✓</b> Local Nagpur contact</div><div><b>✓</b> Multiple service categories</div><div><b>✓</b> Direct phone enquiry</div><div><b>✓</b> WhatsApp enquiry</div><div><b>✓</b> Residential & commercial</div><div><b>✓</b> Fan & cooler work</div></div></div>
+</div></section>
+
+<section id="gallery"><div class="wrap"><div class="section-head"><small>WORK GALLERY</small><h2>Project Gallery · हमारे काम की झलक</h2><p>Illustrative placeholders — actual project photos can be added later.</p></div>
+<div class="gallery"><div class="gallery-item"><span>Home Wiring & Installation</span></div><div class="gallery-item"><span>Lighting Work</span></div><div class="gallery-item"><span>MCB & Distribution Board</span></div><div class="gallery-item"><span>Commercial Electrical Work</span></div><div class="gallery-item"><span>Fan Installation & Repair</span></div><div class="gallery-item"><span>Cooler Service</span></div></div>
+<p class="note">Gallery visuals are illustrative design placeholders, not photographs of completed customer projects.</p></div></section>
+
+<section class="dark"><div class="wrap"><div class="section-head"><small>CLIENT FEEDBACK</small><h2>Customer Testimonials · ग्राहक प्रतिक्रिया</h2><p>Real customer reviews will be added after they are received.</p></div><div class="feature-panel" style="text-align:center"><p style="font-size:18px;color:#e2e8f0">Your feedback can appear here.</p><p style="color:#bdc9d8">ग्राहकों की वास्तविक प्रतिक्रिया मिलने के बाद यहाँ प्रकाशित की जाएगी।</p></div></div></section>
+
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><small>GET IN TOUCH</small><h2>Contact Santosh · संपर्क करें</h2><p>Call or WhatsApp to discuss your electrical service requirement.</p></div>
+<div class="contact-grid"><div class="contact-box"><h3>Business Contact</h3><p><strong>Phone / WhatsApp:</strong><br>+91 81800 71540</p><p><strong>Location:</strong><br>Sanjay Gandhi Nagar, Nagpur, Maharashtra<br>Near Rishi Hardware, adjoining lane.</p><a class="btn btn-yellow" href="https://www.google.com/maps/search/?api=1&query=Sanjay+Gandhi+Nagar+near+Rishi+Hardware+Nagpur" target="_blank" rel="noopener">📍 Get Directions</a></div>
+<div class="contact-box"><h3>Send an Enquiry</h3><form id="enquiry"><input id="name" placeholder="Your name / आपका नाम" required><input id="service" placeholder="Service required / कौन-सी सर्विस चाहिए?" required><textarea id="message" placeholder="Brief details / काम की जानकारी"></textarea><button class="btn btn-green" type="submit">Send on WhatsApp ☏</button></form></div></div></div></section>
+</main>
+<footer>© <span id="year"></span> Santosh Power Solutions · Nagpur. All rights reserved.</footer>
+<a class="float" href="https://wa.me/918180071540?text=Hello%20Santosh%2C%20I%20need%20electrical%20service." target="_blank" rel="noopener" aria-label="WhatsApp">☏</a>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('enquiry').addEventListener('submit',function(e){e.preventDefault();const n=document.getElementById('name').value.trim(),s=document.getElementById('service').value.trim(),m=document.getElementById('message').value.trim();const text=`Hello Santosh, my name is ${n}. I need: ${s}. Details: ${m}`;window.open('https://wa.me/918180071540?text='+encodeURIComponent(text),'_blank');});
+let hindi=false;document.getElementById('langBtn').addEventListener('click',()=>{hindi=!hindi;document.getElementById('langBtn').textContent=hindi?'English':'हिंदी';document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=hindi?el.dataset.hi:el.dataset.en;});});
+</script>
+</body></html>
